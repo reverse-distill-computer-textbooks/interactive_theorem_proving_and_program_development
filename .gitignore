@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+/target/
+
+**/target/
+
+# Rocq proof artifacts
+*.vo
+*.vos
+*.vok
+*.glob
+.*.aux

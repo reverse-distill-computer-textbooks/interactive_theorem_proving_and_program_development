@@ -1,0 +1,92 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · A Brief Overview",
+    "part": "Types and logic"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Types and Expressions",
+    "part": "Types and logic"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Propositions and Proofs",
+    "part": "Types and logic"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Dependent Products, or Pandora’s Box",
+    "part": "Types and logic"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Everyday Logic",
+    "part": "Types and logic"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Inductive Data Types",
+    "part": "Induction and tactics"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Tactics and Automation",
+    "part": "Induction and tactics"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Inductive Predicates",
+    "part": "Induction and tactics"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Functions and Their Specifications",
+    "part": "Specifications and programs"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Extraction and Imperative Programming",
+    "part": "Specifications and programs"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · A Case Study",
+    "part": "Specifications and programs"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · The Module System",
+    "part": "Specifications and programs"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Infinite Objects and Proofs",
+    "part": "Advanced proof techniques"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14 · Foundations of Inductive Types",
+    "part": "Advanced proof techniques"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "15 · General Recursion",
+    "part": "Advanced proof techniques"
+  },
+  {
+    "file": "chapters/16.md",
+    "title": "16 · Proof by Reflection",
+    "part": "Advanced proof techniques"
+  },
+  {
+    "file": "chapters/appendix.md",
+    "title": "Appendix",
+    "part": "Appendix"
+  }
+]

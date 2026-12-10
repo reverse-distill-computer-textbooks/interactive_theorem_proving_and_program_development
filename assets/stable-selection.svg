@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 222" role="img" aria-labelledby="title desc">
+<title id="title">Stable selection commutes with joining batches</title>
+<desc id="desc">Split batches are joined before filtering on one route, and filtered before joining on the other. The same four readings remain in the same order.</desc>
+<rect width="600" height="222" rx="13" fill="#eef6fb"/>
+<g font-family="system-ui,sans-serif" font-size="19" text-anchor="middle" fill="#18334b">
+<rect x="34" y="17" width="242" height="40" rx="6" fill="#f7dfaa"/>
+<rect x="324" y="17" width="242" height="40" rx="6" fill="#cde7fa"/>
+<rect x="34" y="154" width="242" height="40" rx="6" fill="#cde7fa"/>
+<rect x="324" y="154" width="242" height="40" rx="6" fill="#cdebdc"/>
+<text x="155" y="43">[2,7,5] and [2,9,5]</text><text x="445" y="43">[2,7,5,2,9,5]</text>
+<text x="155" y="180">[7,5] and [9,5]</text><text x="445" y="180">[7,5,9,5]</text>
+<text x="300" y="23" font-size="13">join</text><text x="300" y="160" font-size="13">join</text>
+<text x="155" y="107">select separately</text><text x="445" y="107">select</text>
+<path d="M280 37h39m-6-6 6 6-6 6M280 174h39m-6-6 6 6-6 6M155 62v26m0 26v32m-5-5 5 5 5-5M445 62v26m0 26v32m-5-5 5 5 5-5" fill="none" stroke="#305575" stroke-width="2"/>
+</g>
+</svg>
