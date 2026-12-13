@@ -6,7 +6,7 @@
 
 Start with judgments: which terms are in scope, what their types are, and what changes when a binder introduces a hypothesis. In chapters 6–8, compare recursion on data with induction on evidence. In chapters 9–12, look for the boundary between a program, its specification, and any runtime effects it will acquire after extraction. The last four chapters cover infinite objects, inductive rules, termination beyond structural recursion, and reflection.
 
-The [author-hosted contents](https://www.labri.fr/perso/casteran/CoqArt/coqart-toc.pdf) supplies the exact numbered order and depths. Some headings use shorter labels. The case studies and exercises are original, not a replacement for the authors’ full development.
+The [author-hosted contents](https://www.labri.fr/perso/casteran/CoqArt/coqart-toc.pdf) supplies the exact numbered order and depths. Some headings use shorter labels. Each chapter teaches its material on its own: rules, modern Rocq/Coq code with proof states, worked examples, exam traps, a cheat sheet and practice problems with complete proof scripts. The case studies and exercises are original; the book's own exercises and full development are not reproduced.
 
 ## Lab: stable selection across batches
 
